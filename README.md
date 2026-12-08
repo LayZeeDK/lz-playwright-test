@@ -1,5 +1,9 @@
 # stryker-playwright-runner
 
+> [!IMPORTANT]
+> This repository is superseded by [muirjs/muir](https://github.com/muirjs/muir) and is archived. New work,
+> issues and pull requests go to muir.
+
 A StrykerJS test runner for Playwright Test. One plugin runs Playwright e2e tests and
 Playwright component tests (`mount()`) as Stryker tests, with per-test coverage, and starts the
 `webServer` once instead of once per mutant. A second plugin adds mutators for the parts of
